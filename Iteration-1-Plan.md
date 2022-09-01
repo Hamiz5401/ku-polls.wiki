@@ -13,7 +13,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 
 # Tasks
 
-All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
+All tasks should be recorded on [Project Board for Iteration 1](https://github.com/Hamiz5401/ku-polls/projects/4).
 
 * Create a task board on Github for this iteration, and enter tasks.
 * Create a polls application with Question and Choice model classes (Tutorial part 2).
