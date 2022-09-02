@@ -13,7 +13,14 @@ SurveyMonkey has limits on free forms, including limits on the number of survey 
 
 For KU student and stuff to create a polls or surveys to use within KU community, The application is easy to use web application which let people create or participate in the polls or surveys or modify polls in the set period of time
 
-    1.Landing page which shows all questions:
+1. Landing page shows a list of available poll questions:
+
+![polls-list-sm](https://user-images.githubusercontent.com/2336331/187809601-9d788b3e-f5d5-4b31-9d74-3999cba9e2f2.png)
+
+
+2. Authenticated user can submit his choice on a poll.  In this mock-up the user has not authenticated yet, so there is a "Please Login" link instead of "Submit Vote" button:
+
+![polls-detail-sm](https://user-images.githubusercontent.com/2336331/187809618-0489980f-cb47-46d3-8227-3133f51231c2.png)
 
 # Main features
 
