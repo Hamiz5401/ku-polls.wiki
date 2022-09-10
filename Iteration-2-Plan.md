@@ -12,7 +12,7 @@ A continuation of iteration1 but with this iteration the user can only vote in a
 
 # Tasks
 
-All tasks should be recorded on [Project Board for Iteration 2](https://github.com/users/Hamiz5401/projects/4/views/1).
+All tasks should be recorded on [Project Board for Iteration 2](https://github.com/users/Hamiz5401/projects/4/views/3).
 
 * Add end_date function.
 * Add is_publish and can_vote in Question class
