@@ -37,6 +37,16 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 
 # Retrospective Summary
 
+## What goes according to the plan?
+- The web function correctly according to the Django's tutorial
+
+## What goes wrong?
+- Some task take longer than expected.
+- Miss spelling occured alot which lead to some error.
+
+## What I learned?
+- Some basic functionality of Django(Might need some time to review).
+- Some task that look easy might take more time than expected because of bugs or other reasons.
 
 
 
